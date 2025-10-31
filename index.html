@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Jedzenie — Преміум Їжа на Замовлення</title>
+    <meta name="description" content="Преміум темний сайт для замовлення домашньої їжі: смачно, затишно, вишукано." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+    <a class="skip-link" href="#content">До змісту</a>
+
+    <header class="site-header" data-elev>
+        <div class="container header-inner">
+            <div class="brand">
+                <span class="brand-mark" aria-hidden="true">◆</span>
+                <span class="brand-text">Jedzenie</span>
+            </div>
+            <nav class="nav" aria-label="Головна навігація">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+            <span class="nav-toggle-line"></span>
+            <span class="nav-toggle-line"></span>
+            <span class="nav-toggle-line"></span>
+            <span class="visually-hidden">Меню</span>
+          </button>
+                <ul id="nav-menu" class="nav-list">
+                    <li><a href="#content">Home</a></li>
+                    <li><a href="#menu">Меню</a></li>
+                    <li><a href="#about">Про мене</a></li>
+                    <li><a href="#contact">Контакти</a></li>
+                    <li><a class="btn btn-primary" href="#order">Замовити</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="content">
+        <section class="hero" aria-label="Головний екран">
+            <div class="container hero-inner">
+                <div class="hero-copy" data-reveal>
+                    <h1 class="display heading-glow">
+                        Premium Homemade Food by Jedzenie
+                    </h1>
+                    <p class="lead">
+                        Домашня кухня з ресторанним смаком — замови зараз.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#menu" class="btn btn-primary btn-lg">Переглянути меню</a>
+                        <a href="#contact" class="btn btn-ghost">Зв'язатися / Замовити</a>
+                    </div>
+                    <ul class="hero-highlights">
+                        <li>Локальні продукти</li>
+                        <li>Індивідуальні порції</li>
+                        <li>Доставка в день замовлення</li>
+                    </ul>
+                </div>
+                <div class="hero-media" data-reveal>
+                    <div class="plate-gloss">
+                        <div class="plate-img" role="img" aria-label="Смачна страва">
+                            <!-- Замініть на своє зображення в assets/img/hero.jpg -->
+                        </div>
+                        <div class="gloss"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="section" aria-labelledby="testimonials-title">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <span class="eyebrow">Відгуки</span>
+                    <h2 id="testimonials-title" class="h2 heading-glow">
+                        Що кажуть клієнти
+                    </h2>
+                    <p class="muted">
+                        Нижче — кілька відгуків. Розділ заповнимо пізніше.
+                    </p>
+                </div>
+                <div class="testimonials-grid">
+                    <article class="testimonial-card" data-reveal>
+                        <div class="testimonial-quote">
+                            "Дуже смачно та затишно, як вдома."
+                        </div>
+                        <div class="testimonial-author">— Ім'я Прізвище</div>
+                    </article>
+                    <article class="testimonial-card" data-reveal>
+                        <div class="testimonial-quote">
+                            "Доставка вчасно, інгредієнти свіжі."
+                        </div>
+                        <div class="testimonial-author">— Клієнт</div>
+                    </article>
+                    <article class="testimonial-card" data-reveal>
+                        <div class="testimonial-quote">
+                            "Ресторанний рівень — за домашньою ціною."
+                        </div>
+                        <div class="testimonial-author">— Постійний гість</div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section section" aria-labelledby="menu-title">
+            <div class="container">
+                <div class="section-head" data-reveal>
+                    <span class="eyebrow">Меню</span>
+                    <h2 id="menu-title" class="h2 heading-glow">Підбірка страв</h2>
+                    <p class="muted">
+                        Щодня — невелике, але вивірене меню. Запросіть індивідуальне замовлення.
+                    </p>
+                </div>
+                <div class="menu-tabs" role="tablist" aria-label="Категорії меню">
+                    <a class="tab" href="#cat-breakfast">Реберця</a>
+                    <a class="tab" href="#cat-mains">Шашлик</a>
+                    <a class="tab" href="#cat-desserts">Чизкейки</a>
+                    <a class="tab" href="#cat-drinks">Млинці</a>
+                    <a class="tab" href="#cat-drinks">Еклери</a>
+                </div>
+
+                <div id="cat-breakfast" class="menu-category" aria-labelledby="cat-breakfast-title">
+                    <h3 id="cat-breakfast-title" class="h4 cat-title">Реберця</h3>
+                    <div class="menu-category-wrapper">
+                        <div class="cards-grid">
+                            <article class="card" data-reveal>
+                                <div class="card-media" aria-hidden="true">
+                                    <img src="public/photo_2_2025-10-31_14-19-35.jpg" alt="rebra" />
+                                </div>
+                                <div class="card-body">
+                                    <h3 class="h4">Свинячі реберця</h3>
+                                    <p class="muted">
+                                        Ребра 1 кг <br /> Це вага готових ребер. Входить: соус, лаваш, доставка.
+                                    </p>
+                                    <div class="price-row">
+                                        <span class="price">800 грн</span
+                    ><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="gallery-wrapper">
+                <button class="gallery-nav gallery-nav-prev" aria-label="Попереднє зображення">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m15 18-6-6 6-6"/>
+                    </svg>
+                </button>
+                <div class="gallery-slider">
+                    <article class="card">
+                        <div class="card-media" aria-hidden="true">
+                            <img src="public/photo_2_2025-10-31_14-19-35.jpg" alt="rebra" />
+                        </div>
+                        <div class="card-body">
+                            <h3 class="h4">Свинячі реберця</h3>
+                            <p class="muted">
+                                Ребра 1 кг <br /> Це вага готових ребер. Входить: соус, лаваш, доставка.
+                            </p>
+                            <div class="price-row">
+                                <span class="price">800 грн</span><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <button class="gallery-nav gallery-nav-next" aria-label="Наступне зображення">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m9 18 6-6-6-6"/>
+                    </svg>
+                </button>
+            </div>
+          </div>
+
+          <div
+            id="cat-mains"
+            class="menu-category"
+            aria-labelledby="cat-mains-title"
+          >
+            <h3 id="cat-mains-title" class="h4 cat-title">Шашлик</h3>
+            <div class="menu-category-wrapper">
+              <div class="cards-grid">
+                <article class="card" data-reveal>
+                  <div class="card-media" aria-hidden="true">
+                    <img
+                      src="public/photo_4_2025-10-31_14-19-35.jpg"
+                      alt="kurkasz"
+                    />
+                  </div>
+                  <div class="card-body">
+                    <h3 class="h4">Шашлик з курки</h3>
+                    <p class="muted">
+                      Курка (філе стегна) 1 кг <br />
+                      Це вага готового шашлику. Входить: соус, лаваш, доставка.
+                    </p>
+                    <div class="price-row">
+                      <span class="price">900 грн</span
+                      ><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                    </div>
+                  </div>
+                </article>
+                <article class="card" data-reveal>
+                  <div class="card-media" aria-hidden="true">
+                    <img
+                      src="public/photo_3_2025-10-31_14-19-35.jpg"
+                      alt="swinsz"
+                    />
+                  </div>
+                  <div class="card-body">
+                    <h3 class="h4">Шашлик зі свинини</h3>
+                    <p class="muted">
+                      Свинина 1 кг <br />
+                      Це вага готового шашлику. Входить: соус, маринована цибуля,
+                      лаваш, доставка.
+                    </p>
+                    <div class="price-row">
+                      <span class="price">1100 грн.</span
+                      ><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                    </div>
+                  </div>
+                </article>
+                 <article class="card" data-reveal>
+                  <div class="card-media" aria-hidden="true">
+                    <img
+                      src="public/photo_2025-10-31_14-41-16.jpg"
+                      alt="swinsz"
+                    />
+                  </div>
+                  <div class="card-body">
+                    <h3 class="h4">Шашлик з телятини</h3>
+                    <p class="muted">
+                      Телятина 1 кг <br />
+                      Це вага готового шашлику. Входить: соус, маринована цибуля,
+                      лаваш, доставка.
+                    </p>
+                    <div class="price-row">
+                      <span class="price"> 1700 грн</span
+                      ><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="gallery-wrapper">
+                <button class="gallery-nav gallery-nav-prev" aria-label="Попереднє зображення">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m15 18-6-6 6-6"/>
+                  </svg>
+                </button>
+                <div class="gallery-slider">
+                  <article class="card">
+                    <div class="card-media" aria-hidden="true">
+                      <img src="public/photo_4_2025-10-31_14-19-35.jpg" alt="kurkasz" />
+                    </div>
+                    <div class="card-body">
+                      <h3 class="h4">Шашлик з курки</h3>
+                      <p class="muted">
+                        Курка (філе стегна) 1 кг <br />
+                        Це вага готового шашлику. Входить: соус, лаваш, доставка.
+                      </p>
+                      <div class="price-row">
+                        <span class="price">900 грн</span><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="card">
+                    <div class="card-media" aria-hidden="true">
+                      <img src="public/photo_3_2025-10-31_14-19-35.jpg" alt="swinsz" />
+                    </div>
+                    <div class="card-body">
+                      <h3 class="h4">Шашлик зі свинини</h3>
+                      <p class="muted">
+                        Свинина 1 кг <br />
+                        Це вага готового шашлику. Входить: соус, маринована цибуля,
+                        лаваш, доставка.
+                      </p>
+                      <div class="price-row">
+                        <span class="price">1100 грн.</span><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="card">
+                    <div class="card-media" aria-hidden="true">
+                      <img src="public/photo_2025-10-31_14-41-16.jpg" alt="swinsz" />
+                    </div>
+                    <div class="card-body">
+                      <h3 class="h4">Шашлик з телятини</h3>
+                      <p class="muted">
+                        Телятина 1 кг <br />
+                        Це вага готового шашлику. Входить: соус, маринована цибуля,
+                        лаваш, доставка.
+                      </p>
+                      <div class="price-row">
+                        <span class="price">1700 грн</span><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <button class="gallery-nav gallery-nav-next" aria-label="Наступне зображення">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m9 18 6-6-6-6"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            id="cat-desserts"
+            class="menu-category"
+            aria-labelledby="cat-desserts-title"
+          >
+            <h3 id="cat-desserts-title" class="h4 cat-title">Чизкейки</h3>
+            <div class="menu-category-wrapper">
+              <div class="cards-grid">
+                <article class="card" data-reveal>
+                  <div class="card-media" aria-hidden="true">
+                    <img src="public/photo_2_2025-10-31_14-51-22.jpg" alt="chamon">
+                  </div>
+                  <div class="card-body">
+                    <h3 class="h4">Чизкейк з хамоном</h3>
+                    <p class="muted">
+                      З крем сиромом, в'яленими томатами, оливками, маслинами та помідорами чері.
+                    </p>
+                    <div class="price-row">
+                      <span class="price">0.5 кг - 500 грн</span
+                      ><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                    </div>
+                  </div>
+                </article>
+                <article class="card" data-reveal>
+                  <div class="card-media" aria-hidden="true">
+                    <img src="public/photo_1_2025-10-31_14-51-22.jpg" alt="losos">
+                  </div>
+                  <div class="card-body">
+                    <h3 class="h4">Чизкейк з слабосоленим лососем</h3>
+                    <p class="muted">
+                     З крем сиром, пармезаном, оливками, маслинами та помідорами чері.
+                    </p>
+                    <div class="price-row">
+                      <span class="price">0.5 кг - 500 грн</span
+                      ><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                    </div>
+                  </div>
+                </article>
+                <article class="card" data-reveal>
+                  <div class="card-media" aria-hidden="true"> <img src="public/photo_1_2025-10-31_14-19-35.jpg" alt="salami"></div>
+                  <div class="card-body">
+                    <h3 class="h4">Чизкейк з пате з курячої печінки</h3>
+                    <p class="muted">
+                     З карамелізованою цибулею, конфі з чорної смородини, помідорами чері та салямі.
+                    </p>
+                    <div class="price-row">
+                      <span class="price">0.5 кг - 500 грн</span
+                      ><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="gallery-wrapper">
+                <button class="gallery-nav gallery-nav-prev" aria-label="Попереднє зображення">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m15 18-6-6 6-6"/>
+                  </svg>
+                </button>
+                <div class="gallery-slider">
+                  <article class="card">
+                    <div class="card-media" aria-hidden="true">
+                      <img src="public/photo_2_2025-10-31_14-51-22.jpg" alt="chamon">
+                    </div>
+                    <div class="card-body">
+                      <h3 class="h4">Чизкейк з хамоном</h3>
+                      <p class="muted">
+                        З крем сиромом, в'яленими томатами, оливками, маслинами та помідорами чері.
+                      </p>
+                      <div class="price-row">
+                        <span class="price">0.5 кг - 500 грн</span><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="card">
+                    <div class="card-media" aria-hidden="true">
+                      <img src="public/photo_1_2025-10-31_14-51-22.jpg" alt="losos">
+                    </div>
+                    <div class="card-body">
+                      <h3 class="h4">Чизкейк з слабосоленим лососем</h3>
+                      <p class="muted">
+                       З крем сиром, пармезаном, оливками, маслинами та помідорами чері.
+                      </p>
+                      <div class="price-row">
+                        <span class="price">0.5 кг - 500 грн</span><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="card">
+                    <div class="card-media" aria-hidden="true">
+                      <img src="public/photo_1_2025-10-31_14-19-35.jpg" alt="salami">
+                    </div>
+                    <div class="card-body">
+                      <h3 class="h4">Чизкейк з пате з курячої печінки</h3>
+                      <p class="muted">
+                       З карамелізованою цибулею, конфі з чорної смородини, помідорами чері та салямі.
+                      </p>
+                      <div class="price-row">
+                        <span class="price">0.5 кг - 500 грн</span><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <button class="gallery-nav gallery-nav-next" aria-label="Наступне зображення">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m9 18 6-6-6-6"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            id="cat-drinks"
+            class="menu-category"
+            aria-labelledby="cat-drinks-title"
+          >
+            <h3 id="cat-drinks-title" class="h4 cat-title">Млинці</h3>
+            <div class="menu-category-wrapper">
+              <div class="cards-grid">
+                <article class="card" data-reveal>
+                  <div class="card-media" aria-hidden="true"><img src="public/photo_6_2025-10-31_14-19-35.jpg" alt="spin"></div>
+                  <div class="card-body">
+                    <h3 class="h4">Млинці шпинатні</h3>
+                    <p class="muted">
+                      З крем сиром та в'яленим томатом.
+                    </p>
+                    <div class="price-row">
+                      <span class="price">150 грам - 70 грн</span
+                      ><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                    </div>
+                  </div>
+                </article>
+                <article class="card" data-reveal>
+                  <div class="card-media" aria-hidden="true"> <img src="public/photo_5_2025-10-31_14-19-35.jpg" alt="chiken"></div>
+                  <div class="card-body">
+                    <h3 class="h4">Млинці з куркою та грибами</h3>
+                    <p class="muted">
+                    Млинці з куркою, грибами та любов'ю
+                    </p>
+                    <div class="price-row">
+                      <span class="price">150 грам - 70 грн</span
+                      ><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                    </div>
+                  </div>
+                </article>
+                <article class="card" data-reveal>
+                  <div class="card-media" aria-hidden="true"> <img src="public/photo_7_2025-10-31_14-19-35.jpg" alt="losos"></div>
+                  <div class="card-body">
+                    <h3 class="h4">Млинці з лососем </h3>
+                    <p class="muted">
+                    З крем сиром та лососем 
+                    </p>
+                    <div class="price-row">
+                      <span class="price">150 грам - 90 грн</span
+                      ><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="gallery-wrapper">
+                <button class="gallery-nav gallery-nav-prev" aria-label="Попереднє зображення">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m15 18-6-6 6-6"/>
+                  </svg>
+                </button>
+                <div class="gallery-slider">
+                  <article class="card">
+                    <div class="card-media" aria-hidden="true"><img src="public/photo_6_2025-10-31_14-19-35.jpg" alt="spin"></div>
+                    <div class="card-body">
+                      <h3 class="h4">Млинці шпинатні</h3>
+                      <p class="muted">
+                        З крем сиром та в'яленим томатом.
+                      </p>
+                      <div class="price-row">
+                        <span class="price">150 грам - 70 грн</span><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="card">
+                    <div class="card-media" aria-hidden="true"> <img src="public/photo_5_2025-10-31_14-19-35.jpg" alt="chiken"></div>
+                    <div class="card-body">
+                      <h3 class="h4">Млинці з куркою та грибами</h3>
+                      <p class="muted">
+                      Млинці з куркою, грибами та любов'ю
+                      </p>
+                      <div class="price-row">
+                        <span class="price">150 грам - 70 грн</span><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="card">
+                    <div class="card-media" aria-hidden="true"> <img src="public/photo_7_2025-10-31_14-19-35.jpg" alt="losos"></div>
+                    <div class="card-body">
+                      <h3 class="h4">Млинці з лососем </h3>
+                      <p class="muted">
+                      З крем сиром та лососем 
+                      </p>
+                      <div class="price-row">
+                        <span class="price">150 грам - 90 грн</span><button class="btn btn-ghost sm" data-add>Додай в кошик</button>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+                <button class="gallery-nav gallery-nav-next" aria-label="Наступне зображення">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m9 18 6-6-6-6"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </section>
+
+      <section
+        id="about"
+        class="about-section section"
+        aria-labelledby="about-title"
+      >
+        <div class="container about-grid">
+          <div class="about-media" data-reveal>
+            <div class="about-photo" role="img" aria-label="Шеф-кухар"></div>
+          </div>
+          <div class="about-copy" data-reveal>
+            <span class="eyebrow">Про мене</span>
+                                    <h2 id="about-title" class="h2 heading-glow">
+                                        Чесна кухня, ручна робота
+                                    </h2>
+                                    <p class="muted">
+                                        Мене звати Наталія. Я готую як для своїх: уважно, з повагою до продуктів та людей. Невеликі партії — найкраща якість та тепла подача.
+                                    </p>
+                                    <div class="trust-row">
+                                        <div class="trust-item">
+                                            <span class="trust-num">100+</span
+                ><span class="trust-label">задоволених клієнтів</span>
+                                        </div>
+                                        <div class="trust-item">
+                                            <span class="trust-num">щодня</span
+                ><span class="trust-label">свіжі продукти</span>
+                                        </div>
+                                        <div class="trust-item">
+                                            <span class="trust-num">5★</span
+                ><span class="trust-label">домашній сервіс</span>
+                                        </div>
+                                    </div>
+                                    <ul class="list-check">
+                                        <li>Персональні уподобання та алергії</li>
+                                        <li>Зручні слоти доставки</li>
+                                        <li>Прозорі інгредієнти</li>
+                                    </ul>
+                                </div>
+                            </div>
+        </section>
+
+        <section id="order" class="cta-section section" aria-labelledby="order-title">
+            <div class="container cta-inner" data-reveal>
+                <h2 id="order-title" class="h2">Готові зробити замовлення?</h2>
+                <p class="muted">
+                    Напишіть бажані страви та час. Підтверджу склад та доставку.
+                </p>
+                <div class="cta-actions">
+                    <a class="btn btn-primary btn-lg" href="#contact">Зв'язатися</a>
+                    <a class="btn btn-ghost" href="#menu">Обрати страви</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section section" aria-labelledby="contact-title">
+            <div class="container contact-grid">
+                <div class="contact-copy" data-reveal>
+                    <span class="eyebrow">Контакти</span>
+                    <h2 id="contact-title" class="h2">Напишіть мені</h2>
+                    <p class="muted">
+                        WhatsApp, Telegram або форма нижче — відповідаю швидко.
+                    </p>
+                    <div class="contact-links">
+                        <a class="social-round" href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    d="M20.52 3.48A11.9 11.9 0 0 0 12.06 0C5.5 0 .21 5.29.21 11.84c0 2.09.55 4.14 1.6 5.95L0 24l6.39-1.77a11.8 11.8 0 0 0 5.67 1.45h.01c6.55 0 11.84-5.29 11.84-11.84 0-3.17-1.23-6.15-3.39-8.31Z"
+                  />
+                </svg>
+                        </a>
+                        <a class="social-round" href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.2 2.3.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.9-.4 2.3-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.2-2.3-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.9.4-2.3.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2"
+                  />
+                </svg>
+                        </a>
+                        <a class="social-round" href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    d="M9.04 15.42 8.9 19.9c.4 0 .58-.17.8-.38l1.92-1.84 3.98 2.92c.73.4 1.26.19 1.46-.68l2.65-12.42c.27-1.23-.47-1.71-1.18-1.4L3.2 9.7c-1.2.48-1.18 1.16-.2 1.46l4.68 1.46 10.88-6.86c.51-.34.97-.15.59.2L9.04 15.42Z"
+                  />
+                </svg>
+                        </a>
+                        <a class="link-gold" href="mailto:order@example.com">Email</a>
+                    </div>
+                </div>
+                <form class="contact-form" data-reveal aria-label="Форма зв'язку">
+                    <div class="form-row">
+                        <label for="name">Ім'я</label>
+                        <input id="name" name="name" type="text" placeholder="Як до вас звертатися" required />
+                    </div>
+                    <div class="form-row">
+                        <label for="phone">Телефон</label>
+                        <input id="phone" name="phone" type="tel" placeholder="Напр.: +48 600 000 000" />
+                    </div>
+                    <div class="form-row">
+                        <label for="message">Повідомлення</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Що хочете замовити? Зручний час?" required></textarea>
+                    </div>
+                    <button class="btn btn-primary" type="submit">Надіслати</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="brand brand-small">
+                <span class="brand-mark" aria-hidden="true">◆</span>
+                <span class="brand-text">Jedzenie</span>
+            </div>
+            <div class="footer-right">
+                <div class="footer-social">
+                    <a class="social-round" href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M20.52 3.48A11.9 11.9 0 0 0 12.06 0C5.5 0 .21 5.29.21 11.84c0 2.09.55 4.14 1.6 5.95L0 24l6.39-1.77a11.8 11.8 0 0 0 5.67 1.45h.01c6.55 0 11.84-5.29 11.84-11.84 0-3.17-1.23-6.15-3.39-8.31Z"
+                />
+              </svg>
+                    </a>
+                    <a class="social-round" href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.2 2.3.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.9-.4 2.3-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.2-2.3-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.9.4-2.3.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2"
+                />
+              </svg>
+                    </a>
+                    <a class="social-round" href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M9.04 15.42 8.9 19.9c.4 0 .58-.17.8-.38l1.92-1.84 3.98 2.92c.73.4 1.26.19 1.46-.68l2.65-12.42c.27-1.23-.47-1.71-1.18-1.4L3.2 9.7c-1.2.48-1.18 1.16-.2 1.46l4.68 1.46 10.88-6.86c.51-.34.97-.15.59.2L9.04 15.42Z"
+                />
+              </svg>
+                    </a>
+                </div>
+                <span class="muted">© <span id="year"></span> Jedzenie. Всі права захищені.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
